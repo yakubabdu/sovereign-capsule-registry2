@@ -1,0 +1,1 @@
+# sovereign-capsule-registry2
